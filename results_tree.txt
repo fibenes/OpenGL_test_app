@@ -1,0 +1,1185 @@
+../results
+├── arm_macos_test4
+│   └── bench_20251229_195207
+│       ├── manifest.txt
+│       ├── rubik
+│       │   ├── cpu
+│       │   │   ├── dynamic
+│       │   │   │   ├── n11
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200413.json
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200413_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200428.json
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200428_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200443.json
+│       │   │   │   │   └── cpu_dynamic_n11_cpu_20251229_200443_frames.csv
+│       │   │   │   ├── n15
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200458.json
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200458_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200513.json
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200513_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200529.json
+│       │   │   │   │   └── cpu_dynamic_n15_cpu_20251229_200529_frames.csv
+│       │   │   │   ├── n3
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_200242.json
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_200242_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_200257.json
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_200257_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_200312.json
+│       │   │   │   │   └── cpu_dynamic_n3_cpu_20251229_200312_frames.csv
+│       │   │   │   └── n7
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200327.json
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200327_frames.csv
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200342.json
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200342_frames.csv
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200358.json
+│       │   │   │       └── cpu_dynamic_n7_cpu_20251229_200358_frames.csv
+│       │   │   └── static
+│       │   │       ├── n11
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_200111.json
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_200111_frames.csv
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_200126.json
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_200126_frames.csv
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_200141.json
+│       │   │       │   └── cpu_static_n11_cpu_20251229_200141_frames.csv
+│       │   │       ├── n15
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_200156.json
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_200156_frames.csv
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_200212.json
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_200212_frames.csv
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_200227.json
+│       │   │       │   └── cpu_static_n15_cpu_20251229_200227_frames.csv
+│       │   │       ├── n3
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195940.json
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195940_frames.csv
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195955.json
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195955_frames.csv
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_200010.json
+│       │   │       │   └── cpu_static_n3_cpu_20251229_200010_frames.csv
+│       │   │       └── n7
+│       │   │           ├── cpu_static_n7_cpu_20251229_200025.json
+│       │   │           ├── cpu_static_n7_cpu_20251229_200025_frames.csv
+│       │   │           ├── cpu_static_n7_cpu_20251229_200041.json
+│       │   │           ├── cpu_static_n7_cpu_20251229_200041_frames.csv
+│       │   │           ├── cpu_static_n7_cpu_20251229_200056.json
+│       │   │           └── cpu_static_n7_cpu_20251229_200056_frames.csv
+│       │   ├── gl_adv
+│       │   │   ├── dynamic
+│       │   │   │   ├── n11
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202650.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202650_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202720.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202720_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202750.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202750_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202650.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202650_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202720.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202720_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202750.json
+│       │   │   │   │   └── gl_adv_dynamic_n11_gpu_20251229_202750_frames.csv
+│       │   │   │   ├── n15
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202821.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202821_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202851.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202851_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202921.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202921_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202821.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202821_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202851.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202851_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202921.json
+│       │   │   │   │   └── gl_adv_dynamic_n15_gpu_20251229_202921_frames.csv
+│       │   │   │   ├── n3
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202349.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202349_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202419.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202419_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202450.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202450_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202349.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202349_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202419.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202419_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202450.json
+│       │   │   │   │   └── gl_adv_dynamic_n3_gpu_20251229_202450_frames.csv
+│       │   │   │   └── n7
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202520.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202520_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202550.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202550_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202620.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202620_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202520.json
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202520_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202550.json
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202550_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202620.json
+│       │   │   │       └── gl_adv_dynamic_n7_gpu_20251229_202620_frames.csv
+│       │   │   └── static
+│       │   │       ├── n11
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202048.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202048_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202119.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202119_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202149.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_202149_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_202048.json
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_202048_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_202119.json
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_202119_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_202149.json
+│       │   │       │   └── gl_adv_static_n11_gpu_20251229_202149_frames.csv
+│       │   │       ├── n15
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202219.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202219_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202249.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202249_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202319.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_202319_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_202219.json
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_202219_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_202249.json
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_202249_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_202319.json
+│       │   │       │   └── gl_adv_static_n15_gpu_20251229_202319_frames.csv
+│       │   │       ├── n3
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201748.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201748_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201818.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201818_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201848.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201848_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201748.json
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201748_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201818.json
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201818_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201848.json
+│       │   │       │   └── gl_adv_static_n3_gpu_20251229_201848_frames.csv
+│       │   │       └── n7
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201918.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201918_frames.csv
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201948.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201948_frames.csv
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_202018.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_202018_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201918.json
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201918_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201948.json
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201948_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_202018.json
+│       │   │           └── gl_adv_static_n7_gpu_20251229_202018_frames.csv
+│       │   └── gl_legacy
+│       │       ├── dynamic
+│       │       │   ├── n11
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201447.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201447_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201517.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201517_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201547.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201547_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201447.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201447_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201517.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201517_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201547.json
+│       │       │   │   └── gl_legacy_dynamic_n11_gpu_20251229_201547_frames.csv
+│       │       │   ├── n15
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201617.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201617_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201647.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201647_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201717.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201717_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201617.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201617_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201647.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201647_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201717.json
+│       │       │   │   └── gl_legacy_dynamic_n15_gpu_20251229_201717_frames.csv
+│       │       │   ├── n3
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201146.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201146_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201216.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201216_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201246.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_201246_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_201146.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_201146_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_201216.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_201216_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_201246.json
+│       │       │   │   └── gl_legacy_dynamic_n3_gpu_20251229_201246_frames.csv
+│       │       │   └── n7
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201316.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201316_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201346.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201346_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201417.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201417_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201316.json
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201316_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201346.json
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201346_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201417.json
+│       │       │       └── gl_legacy_dynamic_n7_gpu_20251229_201417_frames.csv
+│       │       └── static
+│       │           ├── n11
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200845.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200845_frames.csv
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200915.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200915_frames.csv
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200945.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200945_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200845.json
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200845_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200915.json
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200915_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200945.json
+│       │           │   └── gl_legacy_static_n11_gpu_20251229_200945_frames.csv
+│       │           ├── n15
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201015.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201015_frames.csv
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201045.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201045_frames.csv
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201116.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_201116_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_201015.json
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_201015_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_201045.json
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_201045_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_201116.json
+│       │           │   └── gl_legacy_static_n15_gpu_20251229_201116_frames.csv
+│       │           ├── n3
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200544.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200544_frames.csv
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200614.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200614_frames.csv
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200644.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200644_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200544.json
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200544_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200614.json
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200614_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200644.json
+│       │           │   └── gl_legacy_static_n3_gpu_20251229_200644_frames.csv
+│       │           └── n7
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200714.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200714_frames.csv
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200744.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200744_frames.csv
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200815.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200815_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200714.json
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200714_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200744.json
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200744_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200815.json
+│       │               └── gl_legacy_static_n7_gpu_20251229_200815_frames.csv
+│       └── wire
+│           ├── cpu
+│           │   ├── dynamic
+│           │   │   └── n1
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_195253.json
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_195253_frames.csv
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_195308.json
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_195308_frames.csv
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_195323.json
+│           │   │       └── cpu_dynamic_n1_cpu_20251229_195323_frames.csv
+│           │   └── static
+│           │       └── n1
+│           │           ├── cpu_static_n1_cpu_20251229_195207.json
+│           │           ├── cpu_static_n1_cpu_20251229_195207_frames.csv
+│           │           ├── cpu_static_n1_cpu_20251229_195222.json
+│           │           ├── cpu_static_n1_cpu_20251229_195222_frames.csv
+│           │           ├── cpu_static_n1_cpu_20251229_195237.json
+│           │           └── cpu_static_n1_cpu_20251229_195237_frames.csv
+│           ├── gl_adv
+│           │   ├── dynamic
+│           │   │   └── n1
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195809.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195809_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195840.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195840_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195910.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195910_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195809.json
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195809_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195840.json
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195840_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195910.json
+│           │   │       └── gl_adv_dynamic_n1_gpu_20251229_195910_frames.csv
+│           │   └── static
+│           │       └── n1
+│           │           ├── gl_adv_static_n1_cpu_20251229_195639.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195639_frames.csv
+│           │           ├── gl_adv_static_n1_cpu_20251229_195709.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195709_frames.csv
+│           │           ├── gl_adv_static_n1_cpu_20251229_195739.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195739_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195639.json
+│           │           ├── gl_adv_static_n1_gpu_20251229_195639_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195709.json
+│           │           ├── gl_adv_static_n1_gpu_20251229_195709_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195739.json
+│           │           └── gl_adv_static_n1_gpu_20251229_195739_frames.csv
+│           └── gl_legacy
+│               ├── dynamic
+│               │   └── n1
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195508.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195508_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195539.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195539_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195609.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195609_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195508.json
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195508_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195539.json
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195539_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195609.json
+│               │       └── gl_legacy_dynamic_n1_gpu_20251229_195609_frames.csv
+│               └── static
+│                   └── n1
+│                       ├── gl_legacy_static_n1_cpu_20251229_195338.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_195338_frames.csv
+│                       ├── gl_legacy_static_n1_cpu_20251229_195408.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_195408_frames.csv
+│                       ├── gl_legacy_static_n1_cpu_20251229_195438.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_195438_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_195338.json
+│                       ├── gl_legacy_static_n1_gpu_20251229_195338_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_195408.json
+│                       ├── gl_legacy_static_n1_gpu_20251229_195408_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_195438.json
+│                       └── gl_legacy_static_n1_gpu_20251229_195438_frames.csv
+├── arm_macos_test5__gl_only
+│   └── bench_20251229_202951
+│       ├── manifest.txt
+│       └── rubik
+│           ├── gl_adv
+│           │   └── dynamic
+│           │       ├── n11
+│           │       │   ├── gl_adv_dynamic_n11_cpu_20251229_203415.json
+│           │       │   ├── gl_adv_dynamic_n11_cpu_20251229_203415_frames.csv
+│           │       │   ├── gl_adv_dynamic_n11_gpu_20251229_203415.json
+│           │       │   └── gl_adv_dynamic_n11_gpu_20251229_203415_frames.csv
+│           │       ├── n13
+│           │       │   ├── gl_adv_dynamic_n13_cpu_20251229_203425.json
+│           │       │   ├── gl_adv_dynamic_n13_cpu_20251229_203425_frames.csv
+│           │       │   ├── gl_adv_dynamic_n13_gpu_20251229_203425.json
+│           │       │   └── gl_adv_dynamic_n13_gpu_20251229_203425_frames.csv
+│           │       ├── n15
+│           │       │   ├── gl_adv_dynamic_n15_cpu_20251229_203435.json
+│           │       │   ├── gl_adv_dynamic_n15_cpu_20251229_203435_frames.csv
+│           │       │   ├── gl_adv_dynamic_n15_gpu_20251229_203435.json
+│           │       │   └── gl_adv_dynamic_n15_gpu_20251229_203435_frames.csv
+│           │       ├── n17
+│           │       │   ├── gl_adv_dynamic_n17_cpu_20251229_203445.json
+│           │       │   ├── gl_adv_dynamic_n17_cpu_20251229_203445_frames.csv
+│           │       │   ├── gl_adv_dynamic_n17_gpu_20251229_203445.json
+│           │       │   └── gl_adv_dynamic_n17_gpu_20251229_203445_frames.csv
+│           │       ├── n19
+│           │       │   ├── gl_adv_dynamic_n19_cpu_20251229_203456.json
+│           │       │   ├── gl_adv_dynamic_n19_cpu_20251229_203456_frames.csv
+│           │       │   ├── gl_adv_dynamic_n19_gpu_20251229_203456.json
+│           │       │   └── gl_adv_dynamic_n19_gpu_20251229_203456_frames.csv
+│           │       ├── n21
+│           │       │   ├── gl_adv_dynamic_n21_cpu_20251229_203506.json
+│           │       │   ├── gl_adv_dynamic_n21_cpu_20251229_203506_frames.csv
+│           │       │   ├── gl_adv_dynamic_n21_gpu_20251229_203506.json
+│           │       │   └── gl_adv_dynamic_n21_gpu_20251229_203506_frames.csv
+│           │       ├── n23
+│           │       │   ├── gl_adv_dynamic_n23_cpu_20251229_203516.json
+│           │       │   ├── gl_adv_dynamic_n23_cpu_20251229_203516_frames.csv
+│           │       │   ├── gl_adv_dynamic_n23_gpu_20251229_203516.json
+│           │       │   └── gl_adv_dynamic_n23_gpu_20251229_203516_frames.csv
+│           │       ├── n25
+│           │       │   ├── gl_adv_dynamic_n25_cpu_20251229_203526.json
+│           │       │   ├── gl_adv_dynamic_n25_cpu_20251229_203526_frames.csv
+│           │       │   ├── gl_adv_dynamic_n25_gpu_20251229_203526.json
+│           │       │   └── gl_adv_dynamic_n25_gpu_20251229_203526_frames.csv
+│           │       ├── n27
+│           │       │   ├── gl_adv_dynamic_n27_cpu_20251229_203536.json
+│           │       │   ├── gl_adv_dynamic_n27_cpu_20251229_203536_frames.csv
+│           │       │   ├── gl_adv_dynamic_n27_gpu_20251229_203536.json
+│           │       │   └── gl_adv_dynamic_n27_gpu_20251229_203536_frames.csv
+│           │       ├── n29
+│           │       │   ├── gl_adv_dynamic_n29_cpu_20251229_203546.json
+│           │       │   ├── gl_adv_dynamic_n29_cpu_20251229_203546_frames.csv
+│           │       │   ├── gl_adv_dynamic_n29_gpu_20251229_203546.json
+│           │       │   └── gl_adv_dynamic_n29_gpu_20251229_203546_frames.csv
+│           │       ├── n31
+│           │       │   ├── gl_adv_dynamic_n31_cpu_20251229_203556.json
+│           │       │   ├── gl_adv_dynamic_n31_cpu_20251229_203556_frames.csv
+│           │       │   ├── gl_adv_dynamic_n31_gpu_20251229_203556.json
+│           │       │   └── gl_adv_dynamic_n31_gpu_20251229_203556_frames.csv
+│           │       ├── n33
+│           │       │   ├── gl_adv_dynamic_n33_cpu_20251229_203607.json
+│           │       │   ├── gl_adv_dynamic_n33_cpu_20251229_203607_frames.csv
+│           │       │   ├── gl_adv_dynamic_n33_gpu_20251229_203607.json
+│           │       │   └── gl_adv_dynamic_n33_gpu_20251229_203607_frames.csv
+│           │       ├── n35
+│           │       │   ├── gl_adv_dynamic_n35_cpu_20251229_203617.json
+│           │       │   ├── gl_adv_dynamic_n35_cpu_20251229_203617_frames.csv
+│           │       │   ├── gl_adv_dynamic_n35_gpu_20251229_203617.json
+│           │       │   └── gl_adv_dynamic_n35_gpu_20251229_203617_frames.csv
+│           │       ├── n37
+│           │       │   ├── gl_adv_dynamic_n37_cpu_20251229_203627.json
+│           │       │   ├── gl_adv_dynamic_n37_cpu_20251229_203627_frames.csv
+│           │       │   ├── gl_adv_dynamic_n37_gpu_20251229_203627.json
+│           │       │   └── gl_adv_dynamic_n37_gpu_20251229_203627_frames.csv
+│           │       ├── n39
+│           │       │   ├── gl_adv_dynamic_n39_cpu_20251229_203637.json
+│           │       │   ├── gl_adv_dynamic_n39_cpu_20251229_203637_frames.csv
+│           │       │   ├── gl_adv_dynamic_n39_gpu_20251229_203637.json
+│           │       │   └── gl_adv_dynamic_n39_gpu_20251229_203637_frames.csv
+│           │       ├── n41
+│           │       │   ├── gl_adv_dynamic_n41_cpu_20251229_203647.json
+│           │       │   ├── gl_adv_dynamic_n41_cpu_20251229_203647_frames.csv
+│           │       │   ├── gl_adv_dynamic_n41_gpu_20251229_203647.json
+│           │       │   └── gl_adv_dynamic_n41_gpu_20251229_203647_frames.csv
+│           │       ├── n43
+│           │       │   ├── gl_adv_dynamic_n43_cpu_20251229_203657.json
+│           │       │   ├── gl_adv_dynamic_n43_cpu_20251229_203657_frames.csv
+│           │       │   ├── gl_adv_dynamic_n43_gpu_20251229_203657.json
+│           │       │   └── gl_adv_dynamic_n43_gpu_20251229_203657_frames.csv
+│           │       ├── n45
+│           │       │   ├── gl_adv_dynamic_n45_cpu_20251229_203708.json
+│           │       │   ├── gl_adv_dynamic_n45_cpu_20251229_203708_frames.csv
+│           │       │   ├── gl_adv_dynamic_n45_gpu_20251229_203708.json
+│           │       │   └── gl_adv_dynamic_n45_gpu_20251229_203708_frames.csv
+│           │       ├── n47
+│           │       │   ├── gl_adv_dynamic_n47_cpu_20251229_203718.json
+│           │       │   ├── gl_adv_dynamic_n47_cpu_20251229_203718_frames.csv
+│           │       │   ├── gl_adv_dynamic_n47_gpu_20251229_203718.json
+│           │       │   └── gl_adv_dynamic_n47_gpu_20251229_203718_frames.csv
+│           │       ├── n49
+│           │       │   ├── gl_adv_dynamic_n49_cpu_20251229_203728.json
+│           │       │   ├── gl_adv_dynamic_n49_cpu_20251229_203728_frames.csv
+│           │       │   ├── gl_adv_dynamic_n49_gpu_20251229_203728.json
+│           │       │   └── gl_adv_dynamic_n49_gpu_20251229_203728_frames.csv
+│           │       ├── n5
+│           │       │   ├── gl_adv_dynamic_n5_cpu_20251229_203345.json
+│           │       │   ├── gl_adv_dynamic_n5_cpu_20251229_203345_frames.csv
+│           │       │   ├── gl_adv_dynamic_n5_gpu_20251229_203345.json
+│           │       │   └── gl_adv_dynamic_n5_gpu_20251229_203345_frames.csv
+│           │       ├── n7
+│           │       │   ├── gl_adv_dynamic_n7_cpu_20251229_203355.json
+│           │       │   ├── gl_adv_dynamic_n7_cpu_20251229_203355_frames.csv
+│           │       │   ├── gl_adv_dynamic_n7_gpu_20251229_203355.json
+│           │       │   └── gl_adv_dynamic_n7_gpu_20251229_203355_frames.csv
+│           │       └── n9
+│           │           ├── gl_adv_dynamic_n9_cpu_20251229_203405.json
+│           │           ├── gl_adv_dynamic_n9_cpu_20251229_203405_frames.csv
+│           │           ├── gl_adv_dynamic_n9_gpu_20251229_203405.json
+│           │           └── gl_adv_dynamic_n9_gpu_20251229_203405_frames.csv
+│           └── gl_legacy
+│               └── dynamic
+│                   ├── n11
+│                   │   ├── gl_legacy_dynamic_n11_cpu_20251229_203021.json
+│                   │   ├── gl_legacy_dynamic_n11_cpu_20251229_203021_frames.csv
+│                   │   ├── gl_legacy_dynamic_n11_gpu_20251229_203021.json
+│                   │   └── gl_legacy_dynamic_n11_gpu_20251229_203021_frames.csv
+│                   ├── n13
+│                   │   ├── gl_legacy_dynamic_n13_cpu_20251229_203032.json
+│                   │   ├── gl_legacy_dynamic_n13_cpu_20251229_203032_frames.csv
+│                   │   ├── gl_legacy_dynamic_n13_gpu_20251229_203032.json
+│                   │   └── gl_legacy_dynamic_n13_gpu_20251229_203032_frames.csv
+│                   ├── n15
+│                   │   ├── gl_legacy_dynamic_n15_cpu_20251229_203042.json
+│                   │   ├── gl_legacy_dynamic_n15_cpu_20251229_203042_frames.csv
+│                   │   ├── gl_legacy_dynamic_n15_gpu_20251229_203042.json
+│                   │   └── gl_legacy_dynamic_n15_gpu_20251229_203042_frames.csv
+│                   ├── n17
+│                   │   ├── gl_legacy_dynamic_n17_cpu_20251229_203052.json
+│                   │   ├── gl_legacy_dynamic_n17_cpu_20251229_203052_frames.csv
+│                   │   ├── gl_legacy_dynamic_n17_gpu_20251229_203052.json
+│                   │   └── gl_legacy_dynamic_n17_gpu_20251229_203052_frames.csv
+│                   ├── n19
+│                   │   ├── gl_legacy_dynamic_n19_cpu_20251229_203102.json
+│                   │   ├── gl_legacy_dynamic_n19_cpu_20251229_203102_frames.csv
+│                   │   ├── gl_legacy_dynamic_n19_gpu_20251229_203102.json
+│                   │   └── gl_legacy_dynamic_n19_gpu_20251229_203102_frames.csv
+│                   ├── n21
+│                   │   ├── gl_legacy_dynamic_n21_cpu_20251229_203112.json
+│                   │   ├── gl_legacy_dynamic_n21_cpu_20251229_203112_frames.csv
+│                   │   ├── gl_legacy_dynamic_n21_gpu_20251229_203112.json
+│                   │   └── gl_legacy_dynamic_n21_gpu_20251229_203112_frames.csv
+│                   ├── n23
+│                   │   ├── gl_legacy_dynamic_n23_cpu_20251229_203122.json
+│                   │   ├── gl_legacy_dynamic_n23_cpu_20251229_203122_frames.csv
+│                   │   ├── gl_legacy_dynamic_n23_gpu_20251229_203122.json
+│                   │   └── gl_legacy_dynamic_n23_gpu_20251229_203122_frames.csv
+│                   ├── n25
+│                   │   ├── gl_legacy_dynamic_n25_cpu_20251229_203132.json
+│                   │   ├── gl_legacy_dynamic_n25_cpu_20251229_203132_frames.csv
+│                   │   ├── gl_legacy_dynamic_n25_gpu_20251229_203132.json
+│                   │   └── gl_legacy_dynamic_n25_gpu_20251229_203132_frames.csv
+│                   ├── n27
+│                   │   ├── gl_legacy_dynamic_n27_cpu_20251229_203142.json
+│                   │   ├── gl_legacy_dynamic_n27_cpu_20251229_203142_frames.csv
+│                   │   ├── gl_legacy_dynamic_n27_gpu_20251229_203142.json
+│                   │   └── gl_legacy_dynamic_n27_gpu_20251229_203142_frames.csv
+│                   ├── n29
+│                   │   ├── gl_legacy_dynamic_n29_cpu_20251229_203153.json
+│                   │   ├── gl_legacy_dynamic_n29_cpu_20251229_203153_frames.csv
+│                   │   ├── gl_legacy_dynamic_n29_gpu_20251229_203153.json
+│                   │   └── gl_legacy_dynamic_n29_gpu_20251229_203153_frames.csv
+│                   ├── n31
+│                   │   ├── gl_legacy_dynamic_n31_cpu_20251229_203203.json
+│                   │   ├── gl_legacy_dynamic_n31_cpu_20251229_203203_frames.csv
+│                   │   ├── gl_legacy_dynamic_n31_gpu_20251229_203203.json
+│                   │   └── gl_legacy_dynamic_n31_gpu_20251229_203203_frames.csv
+│                   ├── n33
+│                   │   ├── gl_legacy_dynamic_n33_cpu_20251229_203213.json
+│                   │   ├── gl_legacy_dynamic_n33_cpu_20251229_203213_frames.csv
+│                   │   ├── gl_legacy_dynamic_n33_gpu_20251229_203213.json
+│                   │   └── gl_legacy_dynamic_n33_gpu_20251229_203213_frames.csv
+│                   ├── n35
+│                   │   ├── gl_legacy_dynamic_n35_cpu_20251229_203223.json
+│                   │   ├── gl_legacy_dynamic_n35_cpu_20251229_203223_frames.csv
+│                   │   ├── gl_legacy_dynamic_n35_gpu_20251229_203223.json
+│                   │   └── gl_legacy_dynamic_n35_gpu_20251229_203223_frames.csv
+│                   ├── n37
+│                   │   ├── gl_legacy_dynamic_n37_cpu_20251229_203233.json
+│                   │   ├── gl_legacy_dynamic_n37_cpu_20251229_203233_frames.csv
+│                   │   ├── gl_legacy_dynamic_n37_gpu_20251229_203233.json
+│                   │   └── gl_legacy_dynamic_n37_gpu_20251229_203233_frames.csv
+│                   ├── n39
+│                   │   ├── gl_legacy_dynamic_n39_cpu_20251229_203243.json
+│                   │   ├── gl_legacy_dynamic_n39_cpu_20251229_203243_frames.csv
+│                   │   ├── gl_legacy_dynamic_n39_gpu_20251229_203243.json
+│                   │   └── gl_legacy_dynamic_n39_gpu_20251229_203243_frames.csv
+│                   ├── n41
+│                   │   ├── gl_legacy_dynamic_n41_cpu_20251229_203254.json
+│                   │   ├── gl_legacy_dynamic_n41_cpu_20251229_203254_frames.csv
+│                   │   ├── gl_legacy_dynamic_n41_gpu_20251229_203254.json
+│                   │   └── gl_legacy_dynamic_n41_gpu_20251229_203254_frames.csv
+│                   ├── n43
+│                   │   ├── gl_legacy_dynamic_n43_cpu_20251229_203304.json
+│                   │   ├── gl_legacy_dynamic_n43_cpu_20251229_203304_frames.csv
+│                   │   ├── gl_legacy_dynamic_n43_gpu_20251229_203304.json
+│                   │   └── gl_legacy_dynamic_n43_gpu_20251229_203304_frames.csv
+│                   ├── n45
+│                   │   ├── gl_legacy_dynamic_n45_cpu_20251229_203314.json
+│                   │   ├── gl_legacy_dynamic_n45_cpu_20251229_203314_frames.csv
+│                   │   ├── gl_legacy_dynamic_n45_gpu_20251229_203314.json
+│                   │   └── gl_legacy_dynamic_n45_gpu_20251229_203314_frames.csv
+│                   ├── n47
+│                   │   ├── gl_legacy_dynamic_n47_cpu_20251229_203324.json
+│                   │   ├── gl_legacy_dynamic_n47_cpu_20251229_203324_frames.csv
+│                   │   ├── gl_legacy_dynamic_n47_gpu_20251229_203324.json
+│                   │   └── gl_legacy_dynamic_n47_gpu_20251229_203324_frames.csv
+│                   ├── n49
+│                   │   ├── gl_legacy_dynamic_n49_cpu_20251229_203335.json
+│                   │   ├── gl_legacy_dynamic_n49_cpu_20251229_203335_frames.csv
+│                   │   ├── gl_legacy_dynamic_n49_gpu_20251229_203335.json
+│                   │   └── gl_legacy_dynamic_n49_gpu_20251229_203335_frames.csv
+│                   ├── n5
+│                   │   ├── gl_legacy_dynamic_n5_cpu_20251229_202951.json
+│                   │   ├── gl_legacy_dynamic_n5_cpu_20251229_202951_frames.csv
+│                   │   ├── gl_legacy_dynamic_n5_gpu_20251229_202951.json
+│                   │   └── gl_legacy_dynamic_n5_gpu_20251229_202951_frames.csv
+│                   ├── n7
+│                   │   ├── gl_legacy_dynamic_n7_cpu_20251229_203001.json
+│                   │   ├── gl_legacy_dynamic_n7_cpu_20251229_203001_frames.csv
+│                   │   ├── gl_legacy_dynamic_n7_gpu_20251229_203001.json
+│                   │   └── gl_legacy_dynamic_n7_gpu_20251229_203001_frames.csv
+│                   └── n9
+│                       ├── gl_legacy_dynamic_n9_cpu_20251229_203011.json
+│                       ├── gl_legacy_dynamic_n9_cpu_20251229_203011_frames.csv
+│                       ├── gl_legacy_dynamic_n9_gpu_20251229_203011.json
+│                       └── gl_legacy_dynamic_n9_gpu_20251229_203011_frames.csv
+├── intel_macos_test3
+│   └── bench_20251229_194812
+│       ├── manifest.txt
+│       ├── rubik
+│       │   ├── cpu
+│       │   │   ├── dynamic
+│       │   │   │   ├── n11
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200017.json
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200017_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200032.json
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200032_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n11_cpu_20251229_200047.json
+│       │   │   │   │   └── cpu_dynamic_n11_cpu_20251229_200047_frames.csv
+│       │   │   │   ├── n15
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200102.json
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200102_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200118.json
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200118_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n15_cpu_20251229_200133.json
+│       │   │   │   │   └── cpu_dynamic_n15_cpu_20251229_200133_frames.csv
+│       │   │   │   ├── n3
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_195846.json
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_195846_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_195902.json
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_195902_frames.csv
+│       │   │   │   │   ├── cpu_dynamic_n3_cpu_20251229_195917.json
+│       │   │   │   │   └── cpu_dynamic_n3_cpu_20251229_195917_frames.csv
+│       │   │   │   └── n7
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_195932.json
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_195932_frames.csv
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_195947.json
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_195947_frames.csv
+│       │   │   │       ├── cpu_dynamic_n7_cpu_20251229_200002.json
+│       │   │   │       └── cpu_dynamic_n7_cpu_20251229_200002_frames.csv
+│       │   │   └── static
+│       │   │       ├── n11
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_195716.json
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_195716_frames.csv
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_195731.json
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_195731_frames.csv
+│       │   │       │   ├── cpu_static_n11_cpu_20251229_195746.json
+│       │   │       │   └── cpu_static_n11_cpu_20251229_195746_frames.csv
+│       │   │       ├── n15
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_195801.json
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_195801_frames.csv
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_195816.json
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_195816_frames.csv
+│       │   │       │   ├── cpu_static_n15_cpu_20251229_195831.json
+│       │   │       │   └── cpu_static_n15_cpu_20251229_195831_frames.csv
+│       │   │       ├── n3
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195545.json
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195545_frames.csv
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195600.json
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195600_frames.csv
+│       │   │       │   ├── cpu_static_n3_cpu_20251229_195615.json
+│       │   │       │   └── cpu_static_n3_cpu_20251229_195615_frames.csv
+│       │   │       └── n7
+│       │   │           ├── cpu_static_n7_cpu_20251229_195630.json
+│       │   │           ├── cpu_static_n7_cpu_20251229_195630_frames.csv
+│       │   │           ├── cpu_static_n7_cpu_20251229_195645.json
+│       │   │           ├── cpu_static_n7_cpu_20251229_195645_frames.csv
+│       │   │           ├── cpu_static_n7_cpu_20251229_195700.json
+│       │   │           └── cpu_static_n7_cpu_20251229_195700_frames.csv
+│       │   ├── gl_adv
+│       │   │   ├── dynamic
+│       │   │   │   ├── n11
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202255.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202255_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202325.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202325_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202355.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_cpu_20251229_202355_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202255.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202255_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202325.json
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202325_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n11_gpu_20251229_202355.json
+│       │   │   │   │   └── gl_adv_dynamic_n11_gpu_20251229_202355_frames.csv
+│       │   │   │   ├── n15
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202425.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202425_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202456.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202456_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202526.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_cpu_20251229_202526_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202425.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202425_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202456.json
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202456_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n15_gpu_20251229_202526.json
+│       │   │   │   │   └── gl_adv_dynamic_n15_gpu_20251229_202526_frames.csv
+│       │   │   │   ├── n3
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_201954.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_201954_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202024.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202024_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202054.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_cpu_20251229_202054_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_201954.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_201954_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202024.json
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202024_frames.csv
+│       │   │   │   │   ├── gl_adv_dynamic_n3_gpu_20251229_202054.json
+│       │   │   │   │   └── gl_adv_dynamic_n3_gpu_20251229_202054_frames.csv
+│       │   │   │   └── n7
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202124.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202124_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202155.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202155_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202225.json
+│       │   │   │       ├── gl_adv_dynamic_n7_cpu_20251229_202225_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202124.json
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202124_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202155.json
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202155_frames.csv
+│       │   │   │       ├── gl_adv_dynamic_n7_gpu_20251229_202225.json
+│       │   │   │       └── gl_adv_dynamic_n7_gpu_20251229_202225_frames.csv
+│       │   │   └── static
+│       │   │       ├── n11
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201653.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201653_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201723.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201723_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201753.json
+│       │   │       │   ├── gl_adv_static_n11_cpu_20251229_201753_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_201653.json
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_201653_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_201723.json
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_201723_frames.csv
+│       │   │       │   ├── gl_adv_static_n11_gpu_20251229_201753.json
+│       │   │       │   └── gl_adv_static_n11_gpu_20251229_201753_frames.csv
+│       │   │       ├── n15
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201823.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201823_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201854.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201854_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201924.json
+│       │   │       │   ├── gl_adv_static_n15_cpu_20251229_201924_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_201823.json
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_201823_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_201854.json
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_201854_frames.csv
+│       │   │       │   ├── gl_adv_static_n15_gpu_20251229_201924.json
+│       │   │       │   └── gl_adv_static_n15_gpu_20251229_201924_frames.csv
+│       │   │       ├── n3
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201352.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201352_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201422.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201422_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201452.json
+│       │   │       │   ├── gl_adv_static_n3_cpu_20251229_201452_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201352.json
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201352_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201422.json
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201422_frames.csv
+│       │   │       │   ├── gl_adv_static_n3_gpu_20251229_201452.json
+│       │   │       │   └── gl_adv_static_n3_gpu_20251229_201452_frames.csv
+│       │   │       └── n7
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201522.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201522_frames.csv
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201553.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201553_frames.csv
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201623.json
+│       │   │           ├── gl_adv_static_n7_cpu_20251229_201623_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201522.json
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201522_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201553.json
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201553_frames.csv
+│       │   │           ├── gl_adv_static_n7_gpu_20251229_201623.json
+│       │   │           └── gl_adv_static_n7_gpu_20251229_201623_frames.csv
+│       │   └── gl_legacy
+│       │       ├── dynamic
+│       │       │   ├── n11
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201051.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201051_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201121.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201121_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201151.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_cpu_20251229_201151_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201051.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201051_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201121.json
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201121_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n11_gpu_20251229_201151.json
+│       │       │   │   └── gl_legacy_dynamic_n11_gpu_20251229_201151_frames.csv
+│       │       │   ├── n15
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201222.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201222_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201252.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201252_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201322.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_cpu_20251229_201322_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201222.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201222_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201252.json
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201252_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n15_gpu_20251229_201322.json
+│       │       │   │   └── gl_legacy_dynamic_n15_gpu_20251229_201322_frames.csv
+│       │       │   ├── n3
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200750.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200750_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200820.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200820_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200850.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_cpu_20251229_200850_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_200750.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_200750_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_200820.json
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_200820_frames.csv
+│       │       │   │   ├── gl_legacy_dynamic_n3_gpu_20251229_200850.json
+│       │       │   │   └── gl_legacy_dynamic_n3_gpu_20251229_200850_frames.csv
+│       │       │   └── n7
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_200921.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_200921_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_200951.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_200951_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201021.json
+│       │       │       ├── gl_legacy_dynamic_n7_cpu_20251229_201021_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_200921.json
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_200921_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_200951.json
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_200951_frames.csv
+│       │       │       ├── gl_legacy_dynamic_n7_gpu_20251229_201021.json
+│       │       │       └── gl_legacy_dynamic_n7_gpu_20251229_201021_frames.csv
+│       │       └── static
+│       │           ├── n11
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200449.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200449_frames.csv
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200519.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200519_frames.csv
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200549.json
+│       │           │   ├── gl_legacy_static_n11_cpu_20251229_200549_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200449.json
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200449_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200519.json
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200519_frames.csv
+│       │           │   ├── gl_legacy_static_n11_gpu_20251229_200549.json
+│       │           │   └── gl_legacy_static_n11_gpu_20251229_200549_frames.csv
+│       │           ├── n15
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200620.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200620_frames.csv
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200650.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200650_frames.csv
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200720.json
+│       │           │   ├── gl_legacy_static_n15_cpu_20251229_200720_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_200620.json
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_200620_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_200650.json
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_200650_frames.csv
+│       │           │   ├── gl_legacy_static_n15_gpu_20251229_200720.json
+│       │           │   └── gl_legacy_static_n15_gpu_20251229_200720_frames.csv
+│       │           ├── n3
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200148.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200148_frames.csv
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200218.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200218_frames.csv
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200248.json
+│       │           │   ├── gl_legacy_static_n3_cpu_20251229_200248_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200148.json
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200148_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200218.json
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200218_frames.csv
+│       │           │   ├── gl_legacy_static_n3_gpu_20251229_200248.json
+│       │           │   └── gl_legacy_static_n3_gpu_20251229_200248_frames.csv
+│       │           └── n7
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200319.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200319_frames.csv
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200349.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200349_frames.csv
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200419.json
+│       │               ├── gl_legacy_static_n7_cpu_20251229_200419_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200319.json
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200319_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200349.json
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200349_frames.csv
+│       │               ├── gl_legacy_static_n7_gpu_20251229_200419.json
+│       │               └── gl_legacy_static_n7_gpu_20251229_200419_frames.csv
+│       └── wire
+│           ├── cpu
+│           │   ├── dynamic
+│           │   │   └── n1
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_194858.json
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_194858_frames.csv
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_194913.json
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_194913_frames.csv
+│           │   │       ├── cpu_dynamic_n1_cpu_20251229_194928.json
+│           │   │       └── cpu_dynamic_n1_cpu_20251229_194928_frames.csv
+│           │   └── static
+│           │       └── n1
+│           │           ├── cpu_static_n1_cpu_20251229_194812.json
+│           │           ├── cpu_static_n1_cpu_20251229_194812_frames.csv
+│           │           ├── cpu_static_n1_cpu_20251229_194828.json
+│           │           ├── cpu_static_n1_cpu_20251229_194828_frames.csv
+│           │           ├── cpu_static_n1_cpu_20251229_194843.json
+│           │           └── cpu_static_n1_cpu_20251229_194843_frames.csv
+│           ├── gl_adv
+│           │   ├── dynamic
+│           │   │   └── n1
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195414.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195414_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195445.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195445_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195515.json
+│           │   │       ├── gl_adv_dynamic_n1_cpu_20251229_195515_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195414.json
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195414_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195445.json
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195445_frames.csv
+│           │   │       ├── gl_adv_dynamic_n1_gpu_20251229_195515.json
+│           │   │       └── gl_adv_dynamic_n1_gpu_20251229_195515_frames.csv
+│           │   └── static
+│           │       └── n1
+│           │           ├── gl_adv_static_n1_cpu_20251229_195244.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195244_frames.csv
+│           │           ├── gl_adv_static_n1_cpu_20251229_195314.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195314_frames.csv
+│           │           ├── gl_adv_static_n1_cpu_20251229_195344.json
+│           │           ├── gl_adv_static_n1_cpu_20251229_195344_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195244.json
+│           │           ├── gl_adv_static_n1_gpu_20251229_195244_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195314.json
+│           │           ├── gl_adv_static_n1_gpu_20251229_195314_frames.csv
+│           │           ├── gl_adv_static_n1_gpu_20251229_195344.json
+│           │           └── gl_adv_static_n1_gpu_20251229_195344_frames.csv
+│           └── gl_legacy
+│               ├── dynamic
+│               │   └── n1
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195113.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195113_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195144.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195144_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195214.json
+│               │       ├── gl_legacy_dynamic_n1_cpu_20251229_195214_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195113.json
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195113_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195144.json
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195144_frames.csv
+│               │       ├── gl_legacy_dynamic_n1_gpu_20251229_195214.json
+│               │       └── gl_legacy_dynamic_n1_gpu_20251229_195214_frames.csv
+│               └── static
+│                   └── n1
+│                       ├── gl_legacy_static_n1_cpu_20251229_194943.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_194943_frames.csv
+│                       ├── gl_legacy_static_n1_cpu_20251229_195013.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_195013_frames.csv
+│                       ├── gl_legacy_static_n1_cpu_20251229_195043.json
+│                       ├── gl_legacy_static_n1_cpu_20251229_195043_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_194943.json
+│                       ├── gl_legacy_static_n1_gpu_20251229_194943_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_195013.json
+│                       ├── gl_legacy_static_n1_gpu_20251229_195013_frames.csv
+│                       ├── gl_legacy_static_n1_gpu_20251229_195043.json
+│                       └── gl_legacy_static_n1_gpu_20251229_195043_frames.csv
+└── intel_macos_test4_gl_only
+    └── bench_20251229_202556
+        ├── manifest.txt
+        └── rubik
+            ├── gl_adv
+            │   └── dynamic
+            │       ├── n11
+            │       │   ├── gl_adv_dynamic_n11_cpu_20251229_203020.json
+            │       │   ├── gl_adv_dynamic_n11_cpu_20251229_203020_frames.csv
+            │       │   ├── gl_adv_dynamic_n11_gpu_20251229_203020.json
+            │       │   └── gl_adv_dynamic_n11_gpu_20251229_203020_frames.csv
+            │       ├── n13
+            │       │   ├── gl_adv_dynamic_n13_cpu_20251229_203030.json
+            │       │   ├── gl_adv_dynamic_n13_cpu_20251229_203030_frames.csv
+            │       │   ├── gl_adv_dynamic_n13_gpu_20251229_203030.json
+            │       │   └── gl_adv_dynamic_n13_gpu_20251229_203030_frames.csv
+            │       ├── n15
+            │       │   ├── gl_adv_dynamic_n15_cpu_20251229_203040.json
+            │       │   ├── gl_adv_dynamic_n15_cpu_20251229_203040_frames.csv
+            │       │   ├── gl_adv_dynamic_n15_gpu_20251229_203040.json
+            │       │   └── gl_adv_dynamic_n15_gpu_20251229_203040_frames.csv
+            │       ├── n17
+            │       │   ├── gl_adv_dynamic_n17_cpu_20251229_203050.json
+            │       │   ├── gl_adv_dynamic_n17_cpu_20251229_203050_frames.csv
+            │       │   ├── gl_adv_dynamic_n17_gpu_20251229_203050.json
+            │       │   └── gl_adv_dynamic_n17_gpu_20251229_203050_frames.csv
+            │       ├── n19
+            │       │   ├── gl_adv_dynamic_n19_cpu_20251229_203100.json
+            │       │   ├── gl_adv_dynamic_n19_cpu_20251229_203100_frames.csv
+            │       │   ├── gl_adv_dynamic_n19_gpu_20251229_203100.json
+            │       │   └── gl_adv_dynamic_n19_gpu_20251229_203100_frames.csv
+            │       ├── n21
+            │       │   ├── gl_adv_dynamic_n21_cpu_20251229_203110.json
+            │       │   ├── gl_adv_dynamic_n21_cpu_20251229_203110_frames.csv
+            │       │   ├── gl_adv_dynamic_n21_gpu_20251229_203110.json
+            │       │   └── gl_adv_dynamic_n21_gpu_20251229_203110_frames.csv
+            │       ├── n23
+            │       │   ├── gl_adv_dynamic_n23_cpu_20251229_203120.json
+            │       │   ├── gl_adv_dynamic_n23_cpu_20251229_203120_frames.csv
+            │       │   ├── gl_adv_dynamic_n23_gpu_20251229_203120.json
+            │       │   └── gl_adv_dynamic_n23_gpu_20251229_203120_frames.csv
+            │       ├── n25
+            │       │   ├── gl_adv_dynamic_n25_cpu_20251229_203130.json
+            │       │   ├── gl_adv_dynamic_n25_cpu_20251229_203130_frames.csv
+            │       │   ├── gl_adv_dynamic_n25_gpu_20251229_203130.json
+            │       │   └── gl_adv_dynamic_n25_gpu_20251229_203130_frames.csv
+            │       ├── n27
+            │       │   ├── gl_adv_dynamic_n27_cpu_20251229_203140.json
+            │       │   ├── gl_adv_dynamic_n27_cpu_20251229_203140_frames.csv
+            │       │   ├── gl_adv_dynamic_n27_gpu_20251229_203140.json
+            │       │   └── gl_adv_dynamic_n27_gpu_20251229_203140_frames.csv
+            │       ├── n29
+            │       │   ├── gl_adv_dynamic_n29_cpu_20251229_203151.json
+            │       │   ├── gl_adv_dynamic_n29_cpu_20251229_203151_frames.csv
+            │       │   ├── gl_adv_dynamic_n29_gpu_20251229_203151.json
+            │       │   └── gl_adv_dynamic_n29_gpu_20251229_203151_frames.csv
+            │       ├── n31
+            │       │   ├── gl_adv_dynamic_n31_cpu_20251229_203201.json
+            │       │   ├── gl_adv_dynamic_n31_cpu_20251229_203201_frames.csv
+            │       │   ├── gl_adv_dynamic_n31_gpu_20251229_203201.json
+            │       │   └── gl_adv_dynamic_n31_gpu_20251229_203201_frames.csv
+            │       ├── n33
+            │       │   ├── gl_adv_dynamic_n33_cpu_20251229_203211.json
+            │       │   ├── gl_adv_dynamic_n33_cpu_20251229_203211_frames.csv
+            │       │   ├── gl_adv_dynamic_n33_gpu_20251229_203211.json
+            │       │   └── gl_adv_dynamic_n33_gpu_20251229_203211_frames.csv
+            │       ├── n35
+            │       │   ├── gl_adv_dynamic_n35_cpu_20251229_203221.json
+            │       │   ├── gl_adv_dynamic_n35_cpu_20251229_203221_frames.csv
+            │       │   ├── gl_adv_dynamic_n35_gpu_20251229_203221.json
+            │       │   └── gl_adv_dynamic_n35_gpu_20251229_203221_frames.csv
+            │       ├── n37
+            │       │   ├── gl_adv_dynamic_n37_cpu_20251229_203231.json
+            │       │   ├── gl_adv_dynamic_n37_cpu_20251229_203231_frames.csv
+            │       │   ├── gl_adv_dynamic_n37_gpu_20251229_203231.json
+            │       │   └── gl_adv_dynamic_n37_gpu_20251229_203231_frames.csv
+            │       ├── n39
+            │       │   ├── gl_adv_dynamic_n39_cpu_20251229_203241.json
+            │       │   ├── gl_adv_dynamic_n39_cpu_20251229_203241_frames.csv
+            │       │   ├── gl_adv_dynamic_n39_gpu_20251229_203241.json
+            │       │   └── gl_adv_dynamic_n39_gpu_20251229_203241_frames.csv
+            │       ├── n41
+            │       │   ├── gl_adv_dynamic_n41_cpu_20251229_203252.json
+            │       │   ├── gl_adv_dynamic_n41_cpu_20251229_203252_frames.csv
+            │       │   ├── gl_adv_dynamic_n41_gpu_20251229_203252.json
+            │       │   └── gl_adv_dynamic_n41_gpu_20251229_203252_frames.csv
+            │       ├── n43
+            │       │   ├── gl_adv_dynamic_n43_cpu_20251229_203302.json
+            │       │   ├── gl_adv_dynamic_n43_cpu_20251229_203302_frames.csv
+            │       │   ├── gl_adv_dynamic_n43_gpu_20251229_203302.json
+            │       │   └── gl_adv_dynamic_n43_gpu_20251229_203302_frames.csv
+            │       ├── n45
+            │       │   ├── gl_adv_dynamic_n45_cpu_20251229_203312.json
+            │       │   ├── gl_adv_dynamic_n45_cpu_20251229_203312_frames.csv
+            │       │   ├── gl_adv_dynamic_n45_gpu_20251229_203312.json
+            │       │   └── gl_adv_dynamic_n45_gpu_20251229_203312_frames.csv
+            │       ├── n47
+            │       │   ├── gl_adv_dynamic_n47_cpu_20251229_203322.json
+            │       │   ├── gl_adv_dynamic_n47_cpu_20251229_203322_frames.csv
+            │       │   ├── gl_adv_dynamic_n47_gpu_20251229_203322.json
+            │       │   └── gl_adv_dynamic_n47_gpu_20251229_203322_frames.csv
+            │       ├── n49
+            │       │   ├── gl_adv_dynamic_n49_cpu_20251229_203332.json
+            │       │   ├── gl_adv_dynamic_n49_cpu_20251229_203332_frames.csv
+            │       │   ├── gl_adv_dynamic_n49_gpu_20251229_203332.json
+            │       │   └── gl_adv_dynamic_n49_gpu_20251229_203332_frames.csv
+            │       ├── n5
+            │       │   ├── gl_adv_dynamic_n5_cpu_20251229_202949.json
+            │       │   ├── gl_adv_dynamic_n5_cpu_20251229_202949_frames.csv
+            │       │   ├── gl_adv_dynamic_n5_gpu_20251229_202949.json
+            │       │   └── gl_adv_dynamic_n5_gpu_20251229_202949_frames.csv
+            │       ├── n7
+            │       │   ├── gl_adv_dynamic_n7_cpu_20251229_202959.json
+            │       │   ├── gl_adv_dynamic_n7_cpu_20251229_202959_frames.csv
+            │       │   ├── gl_adv_dynamic_n7_gpu_20251229_202959.json
+            │       │   └── gl_adv_dynamic_n7_gpu_20251229_202959_frames.csv
+            │       └── n9
+            │           ├── gl_adv_dynamic_n9_cpu_20251229_203009.json
+            │           ├── gl_adv_dynamic_n9_cpu_20251229_203009_frames.csv
+            │           ├── gl_adv_dynamic_n9_gpu_20251229_203009.json
+            │           └── gl_adv_dynamic_n9_gpu_20251229_203009_frames.csv
+            └── gl_legacy
+                └── dynamic
+                    ├── n11
+                    │   ├── gl_legacy_dynamic_n11_cpu_20251229_202626.json
+                    │   ├── gl_legacy_dynamic_n11_cpu_20251229_202626_frames.csv
+                    │   ├── gl_legacy_dynamic_n11_gpu_20251229_202626.json
+                    │   └── gl_legacy_dynamic_n11_gpu_20251229_202626_frames.csv
+                    ├── n13
+                    │   ├── gl_legacy_dynamic_n13_cpu_20251229_202636.json
+                    │   ├── gl_legacy_dynamic_n13_cpu_20251229_202636_frames.csv
+                    │   ├── gl_legacy_dynamic_n13_gpu_20251229_202636.json
+                    │   └── gl_legacy_dynamic_n13_gpu_20251229_202636_frames.csv
+                    ├── n15
+                    │   ├── gl_legacy_dynamic_n15_cpu_20251229_202646.json
+                    │   ├── gl_legacy_dynamic_n15_cpu_20251229_202646_frames.csv
+                    │   ├── gl_legacy_dynamic_n15_gpu_20251229_202646.json
+                    │   └── gl_legacy_dynamic_n15_gpu_20251229_202646_frames.csv
+                    ├── n17
+                    │   ├── gl_legacy_dynamic_n17_cpu_20251229_202657.json
+                    │   ├── gl_legacy_dynamic_n17_cpu_20251229_202657_frames.csv
+                    │   ├── gl_legacy_dynamic_n17_gpu_20251229_202657.json
+                    │   └── gl_legacy_dynamic_n17_gpu_20251229_202657_frames.csv
+                    ├── n19
+                    │   ├── gl_legacy_dynamic_n19_cpu_20251229_202707.json
+                    │   ├── gl_legacy_dynamic_n19_cpu_20251229_202707_frames.csv
+                    │   ├── gl_legacy_dynamic_n19_gpu_20251229_202707.json
+                    │   └── gl_legacy_dynamic_n19_gpu_20251229_202707_frames.csv
+                    ├── n21
+                    │   ├── gl_legacy_dynamic_n21_cpu_20251229_202717.json
+                    │   ├── gl_legacy_dynamic_n21_cpu_20251229_202717_frames.csv
+                    │   ├── gl_legacy_dynamic_n21_gpu_20251229_202717.json
+                    │   └── gl_legacy_dynamic_n21_gpu_20251229_202717_frames.csv
+                    ├── n23
+                    │   ├── gl_legacy_dynamic_n23_cpu_20251229_202727.json
+                    │   ├── gl_legacy_dynamic_n23_cpu_20251229_202727_frames.csv
+                    │   ├── gl_legacy_dynamic_n23_gpu_20251229_202727.json
+                    │   └── gl_legacy_dynamic_n23_gpu_20251229_202727_frames.csv
+                    ├── n25
+                    │   ├── gl_legacy_dynamic_n25_cpu_20251229_202737.json
+                    │   ├── gl_legacy_dynamic_n25_cpu_20251229_202737_frames.csv
+                    │   ├── gl_legacy_dynamic_n25_gpu_20251229_202737.json
+                    │   └── gl_legacy_dynamic_n25_gpu_20251229_202737_frames.csv
+                    ├── n27
+                    │   ├── gl_legacy_dynamic_n27_cpu_20251229_202747.json
+                    │   ├── gl_legacy_dynamic_n27_cpu_20251229_202747_frames.csv
+                    │   ├── gl_legacy_dynamic_n27_gpu_20251229_202747.json
+                    │   └── gl_legacy_dynamic_n27_gpu_20251229_202747_frames.csv
+                    ├── n29
+                    │   ├── gl_legacy_dynamic_n29_cpu_20251229_202757.json
+                    │   ├── gl_legacy_dynamic_n29_cpu_20251229_202757_frames.csv
+                    │   ├── gl_legacy_dynamic_n29_gpu_20251229_202757.json
+                    │   └── gl_legacy_dynamic_n29_gpu_20251229_202757_frames.csv
+                    ├── n31
+                    │   ├── gl_legacy_dynamic_n31_cpu_20251229_202807.json
+                    │   ├── gl_legacy_dynamic_n31_cpu_20251229_202807_frames.csv
+                    │   ├── gl_legacy_dynamic_n31_gpu_20251229_202807.json
+                    │   └── gl_legacy_dynamic_n31_gpu_20251229_202807_frames.csv
+                    ├── n33
+                    │   ├── gl_legacy_dynamic_n33_cpu_20251229_202817.json
+                    │   ├── gl_legacy_dynamic_n33_cpu_20251229_202817_frames.csv
+                    │   ├── gl_legacy_dynamic_n33_gpu_20251229_202817.json
+                    │   └── gl_legacy_dynamic_n33_gpu_20251229_202817_frames.csv
+                    ├── n35
+                    │   ├── gl_legacy_dynamic_n35_cpu_20251229_202828.json
+                    │   ├── gl_legacy_dynamic_n35_cpu_20251229_202828_frames.csv
+                    │   ├── gl_legacy_dynamic_n35_gpu_20251229_202828.json
+                    │   └── gl_legacy_dynamic_n35_gpu_20251229_202828_frames.csv
+                    ├── n37
+                    │   ├── gl_legacy_dynamic_n37_cpu_20251229_202838.json
+                    │   ├── gl_legacy_dynamic_n37_cpu_20251229_202838_frames.csv
+                    │   ├── gl_legacy_dynamic_n37_gpu_20251229_202838.json
+                    │   └── gl_legacy_dynamic_n37_gpu_20251229_202838_frames.csv
+                    ├── n39
+                    │   ├── gl_legacy_dynamic_n39_cpu_20251229_202848.json
+                    │   ├── gl_legacy_dynamic_n39_cpu_20251229_202848_frames.csv
+                    │   ├── gl_legacy_dynamic_n39_gpu_20251229_202848.json
+                    │   └── gl_legacy_dynamic_n39_gpu_20251229_202848_frames.csv
+                    ├── n41
+                    │   ├── gl_legacy_dynamic_n41_cpu_20251229_202858.json
+                    │   ├── gl_legacy_dynamic_n41_cpu_20251229_202858_frames.csv
+                    │   ├── gl_legacy_dynamic_n41_gpu_20251229_202858.json
+                    │   └── gl_legacy_dynamic_n41_gpu_20251229_202858_frames.csv
+                    ├── n43
+                    │   ├── gl_legacy_dynamic_n43_cpu_20251229_202908.json
+                    │   ├── gl_legacy_dynamic_n43_cpu_20251229_202908_frames.csv
+                    │   ├── gl_legacy_dynamic_n43_gpu_20251229_202908.json
+                    │   └── gl_legacy_dynamic_n43_gpu_20251229_202908_frames.csv
+                    ├── n45
+                    │   ├── gl_legacy_dynamic_n45_cpu_20251229_202919.json
+                    │   ├── gl_legacy_dynamic_n45_cpu_20251229_202919_frames.csv
+                    │   ├── gl_legacy_dynamic_n45_gpu_20251229_202919.json
+                    │   └── gl_legacy_dynamic_n45_gpu_20251229_202919_frames.csv
+                    ├── n47
+                    │   ├── gl_legacy_dynamic_n47_cpu_20251229_202929.json
+                    │   ├── gl_legacy_dynamic_n47_cpu_20251229_202929_frames.csv
+                    │   ├── gl_legacy_dynamic_n47_gpu_20251229_202929.json
+                    │   └── gl_legacy_dynamic_n47_gpu_20251229_202929_frames.csv
+                    ├── n49
+                    │   ├── gl_legacy_dynamic_n49_cpu_20251229_202939.json
+                    │   ├── gl_legacy_dynamic_n49_cpu_20251229_202939_frames.csv
+                    │   ├── gl_legacy_dynamic_n49_gpu_20251229_202939.json
+                    │   └── gl_legacy_dynamic_n49_gpu_20251229_202939_frames.csv
+                    ├── n5
+                    │   ├── gl_legacy_dynamic_n5_cpu_20251229_202556.json
+                    │   ├── gl_legacy_dynamic_n5_cpu_20251229_202556_frames.csv
+                    │   ├── gl_legacy_dynamic_n5_gpu_20251229_202556.json
+                    │   └── gl_legacy_dynamic_n5_gpu_20251229_202556_frames.csv
+                    ├── n7
+                    │   ├── gl_legacy_dynamic_n7_cpu_20251229_202606.json
+                    │   ├── gl_legacy_dynamic_n7_cpu_20251229_202606_frames.csv
+                    │   ├── gl_legacy_dynamic_n7_gpu_20251229_202606.json
+                    │   └── gl_legacy_dynamic_n7_gpu_20251229_202606_frames.csv
+                    └── n9
+                        ├── gl_legacy_dynamic_n9_cpu_20251229_202616.json
+                        ├── gl_legacy_dynamic_n9_cpu_20251229_202616_frames.csv
+                        ├── gl_legacy_dynamic_n9_gpu_20251229_202616.json
+                        └── gl_legacy_dynamic_n9_gpu_20251229_202616_frames.csv
+
+211 directories, 972 files

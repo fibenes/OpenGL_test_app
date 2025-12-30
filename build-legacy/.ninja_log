@@ -1,0 +1,13 @@
+# ninja log v7
+1	13	1767099897698768611	/Users/filip/Documents/_FEL_25_26_Z/MOTA/_semestralka/OpenGL_test/build-legacy/CMakeFiles/cmake.verify_globs	743ea581e2f46045
+14	638	1767099897710982644	CMakeFiles/OpenGL_test.dir/src/app/OrbitCamera.cpp.o	a47587c5eb2c3715
+14	660	1767099897711229364	CMakeFiles/OpenGL_test.dir/src/app/TrackballController.cpp.o	d62dcf6f85006910
+13	717	1767099897710733716	CMakeFiles/OpenGL_test.dir/lib/quaternion_algebra.cpp.o	e9fe84edd7f7bae7
+14	874	1767099897711098569	CMakeFiles/OpenGL_test.dir/src/app/Scene.cpp.o	1c7bc3f031e8680b
+17	982	1767099897714449970	CMakeFiles/OpenGL_test.dir/src/render/RendererGL2Immediate.cpp.o	78605b8acbda51c4
+15	1127	1767099897712355745	CMakeFiles/OpenGL_test.dir/src/render/RendererCPU.cpp.o	8346d9b337120b85
+13	1341	1767099897710862137	CMakeFiles/OpenGL_test.dir/src/app/App.cpp.o	be33e9282db061f4
+20	1428	1767099897717511496	CMakeFiles/OpenGL_test.dir/src/render/RendererGLShader.cpp.o	aa06e413c7836669
+2	12	1767100081093592454	/Users/filip/Documents/_FEL_25_26_Z/MOTA/_semestralka/OpenGL_test/build-legacy/CMakeFiles/cmake.verify_globs	743ea581e2f46045
+16	941	1767100081107058794	CMakeFiles/OpenGL_test.dir/src/main.cpp.o	612e92d2fd731211
+941	1069	1767100082032306919	OpenGL_test	98b0294937894af3

@@ -1,0 +1,16 @@
+# OS bordel
+.DS_Store
+Thumbs.db
+
+# logy
+*.log
+
+# secrets
+.env
+
+# build výstupy
+dist/
+build/
+out/
+benchmark_*
+results.m
